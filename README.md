@@ -2,6 +2,8 @@
 
 一个基于Selenium和Appium的大麦网抢票自动化工具，支持Web端和移动端抢票。
 
+> **想用图形界面？** 直接跑 `python3 gui.py`，详见 [DESKTOP.md](DESKTOP.md)。
+
 ## 🚀 功能特性
 
 - **双端支持**：支持Web端（Selenium）和移动端（Appium）抢票

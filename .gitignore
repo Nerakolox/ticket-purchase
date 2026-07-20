@@ -179,3 +179,13 @@ credentials.json
 # Lock files (except poetry.lock)
 *.lock
 !poetry.lock
+
+# GUI 生成的配置（含 URL / 观演人 / 票档等敏感信息）
+gui_config.json
+damai/config.json
+damai_appium/config.json
+damai_appium/config.jsonc
+
+# PyInstaller
+*.spec
+
